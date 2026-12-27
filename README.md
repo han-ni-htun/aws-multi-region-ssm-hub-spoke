@@ -12,7 +12,9 @@ The infrastructure uses a reusable Terraform module to ensure consistent deploym
 
 ![Architecture](docs/architecture.png)
 
-[Editable Excalidraw Diagram](docs/architecture.excalidraw)
+[Open Architecture in Excalidraw](https://excalidraw.com/#url=https%3A%2F%2Fraw.githubusercontent.com%2Fhan-ni-htun%2Faws-multi-region-ssm-hub-spoke%2Fmain%2Fdocs%2Farchitecture.excalidraw)
+
+[Excalidraw Source File](docs/architecture.excalidraw)
 
 ### AWS Regions
 
